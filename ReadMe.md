@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Hi, I'm Pinky Rana! 👋<br><br>I'm a 3rd-year B.Tech Computer Science student passionate about software development and problem-solving.<br><br>- 💻 Interested in **Full-Stack Development, Software Engineering, and Data Structures & Algorithms**.<br>- 🌱 Currently learning and improving my skills in **React.js, Next.js, Node.js, and backend development**.<br>- 🛠️ I enjoy building projects, exploring new technologies, and turning ideas into practical solutions.<br>- 🧩 Regularly practicing DSA to strengthen my problem-solving skills.
+### Hi, I'm Pinky Rana! 👋<br><br>I'm a 3rd-year B.Tech Computer Science student passionate about software development and problem-solving.<br><br>- 💻 Interested in **Full-Stack Development, Software Engineering, and Data Structures & Algorithms**.<br>🌱 Currently learning and improving my skills in **React.js, Next.js, Node.js, and backend development**.<br>🛠️ I enjoy building projects, exploring new technologies, and turning ideas into practical solutions.<br>🧩 Regularly practicing DSA to strengthen my problem-solving skills.
 
 
 ## 🌐 Socials:
